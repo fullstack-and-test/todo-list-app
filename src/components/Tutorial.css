@@ -1,0 +1,38 @@
+.tutorial {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  border: var(--border) solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+
+body.dark-mode .tutorial {
+  background: var(--dark-surface);
+  border-color: var(--dark-border);
+  box-shadow: var(--dark-shadow-soft);
+}
+
+.tutorial-title {
+  margin-bottom: var(--spacing-md);
+  font-weight: bold;
+  font-size: var(--font-2xl);
+  color: var(--color-text);
+}
+
+body.dark-mode .tutorial-title {
+  color: var(--dark-text);
+}
+
+.tutorial-list {
+  font-size: var(--font-sm);
+  line-height: var(--lh-lg);
+  color: var(--color-text-secondary);
+  padding-left: 0;
+  margin: 0;
+}
+
+body.dark-mode .tutorial-list {
+  color: var(--dark-text-secondary);
+}

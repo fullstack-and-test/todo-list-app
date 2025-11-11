@@ -1,0 +1,103 @@
+.todo-stats {
+  margin: var(--spacing-base) 0 var(--spacing-lg);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius);
+  border: var(--border) solid var(--color-border);
+  background: var(--gradient-surface);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+
+body.dark-mode .todo-stats {
+  background: var(--dark-surface);
+  border-color: var(--dark-border);
+  box-shadow: var(--dark-shadow-soft);
+}
+
+.stats-text {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 100%;
+  margin-bottom: var(--spacing-base);
+  text-align: center;
+  justify-content: center;
+
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+}
+
+body.dark-mode .stats-text {
+  color: var(--dark-text-secondary);
+}
+
+.stats-text strong {
+  color: var(--color-text);
+}
+
+body.dark-mode .stats-text strong {
+  color: var(--dark-text);
+}
+
+.stats-text .completed {
+  color: var(--color-primary);
+  font-size: var(--font-sm);
+}
+
+.stats-text .progress {
+  color: var(--color-accent);
+  font-size: var(--font-sm);
+}
+
+body.dark-mode .stats-text strong:nth-child(2) {
+  border-left-color: var(--dark-border);
+  border-right-color: var(--dark-border);
+}
+
+body.dark-theme .progress-bar {
+  background: var(--dark-muted);
+}
+
+.progress-bar {
+  width: 100%;
+  height: var(--spacing-sm);
+  background: var(--color-muted);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  transition: width 0.5s ease;
+}
+
+body.dark-mode .progress-bar {
+  background: var(--dark-muted);
+}
+
+body.dark-mode .progress-fill {
+  background: var(--color-border);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}

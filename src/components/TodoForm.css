@@ -1,0 +1,123 @@
+.todo-form {
+  padding: var(--spacing-lg);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+
+body.dark-mode .todo-form {
+  background: var(--dark-surface);
+  box-shadow: var(--dark-shadow-soft);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr min-content min-content;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "task deadline button"
+    "priority category error";
+  gap: var(--spacing-base);
+  align-items: center;
+}
+
+.form-grid input[type="text"],
+.form-grid textarea,
+.form-grid select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.todo-input,
+.deadline-input,
+.todo-form select {
+  padding: var(--spacing-md) var(--spacing-base);
+  border: 1px solid var(--color-border);
+  border-radius: var(--spacing-md);
+  font-size: var(--font-base);
+  background: var(--color-muted);
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background: var(--dark-muted);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
+}
+
+.todo-input:focus,
+.deadline-input:focus,
+.todo-form select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background: var(--color-bg);
+  box-shadow: var(--shadow-hover);
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus {
+  border-color: var(--color-accent);
+  background: var(--dark-surface);
+  box-shadow: var(--dark-shadow-hover);
+}
+
+.todo-input {
+  grid-area: task;
+  width: 100%;
+}
+
+.deadline-input {
+  grid-area: deadline;
+  width: max-content;
+  min-width: 50px;
+}
+
+.add-button {
+  grid-area: button;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  padding: var(--spacing-md) var(--spacing-base);
+  border: none;
+  border-radius: var(--spacing-md);
+  font-weight: bold;
+  font-size: var(--font-base);
+  cursor: pointer;
+  background: var(--gradient-primary);
+  color: var(--color-bg);
+  transition: var(--transition);
+}
+
+.add-button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.add-button .icon {
+  width: var(--spacing-lg);
+  height: var(--spacing-lg);
+  padding: var(--spacing-xs);
+  flex-shrink: 0;
+}
+
+.todo-form select:nth-of-type(1) {
+  grid-area: priority;
+  min-width: fit-content;
+  justify-self: start;
+}
+
+.todo-form select:nth-of-type(2) {
+  grid-area: category;
+  min-width: fit-content;
+  justify-self: start;
+}
+
+.error-message {
+  grid-area: error;
+  margin-top: var(--spacing-xs);
+  font-size: var(--font-sm);
+  color: var(--color-danger);
+}

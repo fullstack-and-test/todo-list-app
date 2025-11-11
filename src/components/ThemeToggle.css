@@ -1,0 +1,22 @@
+.theme-toggle {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  background: var(--color-text);
+  color: var(--color-bg);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: var(--font-base);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+body.dark-mode .theme-toggle {
+  background: var(--dark-text);
+  color: var(--dark-bg);
+}
+
+.theme-toggle:hover {
+  transform: scale(1.05);
+}

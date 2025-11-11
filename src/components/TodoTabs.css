@@ -1,0 +1,48 @@
+.tabs-container {
+  display: flex;
+  flex-flow: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.todo-tab {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius);
+  border: var(--border) solid var(--color-border);
+  background: var(--color-bg);
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.todo-tab:hover {
+  background-color: var(--color-bg-muted);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-soft);
+}
+
+.todo-tab.active {
+  border: none;
+  background: var(--gradient-primary);
+  color: var(--color-bg);
+}
+
+/* Темна тема */
+body.dark-mode .todo-tab {
+  border: var(--border) solid var(--dark-border);
+  background: var(--dark-surface);
+  color: var(--dark-text);
+}
+
+body.dark-mode .todo-tab:hover {
+  background: var(--color-primary-hover);
+  color: var(--dark-text);
+}
+
+body.dark-mode .todo-tab.active {
+  background: var(--color-primary);
+  color: var(--dark-text);
+  border-color: var(--color-primary-hover);
+}

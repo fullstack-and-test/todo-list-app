@@ -1,0 +1,27 @@
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item-wrapper {
+  box-shadow: var(--shadow-soft);
+  transition: background var(--transition), box-shadow var(--transition);
+  background: var(--color-surface);
+  border-radius: var(--radius);
+}
+
+.todo-item-wrapper.dragging {
+  background: var(--color-bg-muted);
+  box-shadow: var(--shadow-hover);
+}
+
+body.dark-mode .todo-item-wrapper {
+  background: var(--dark-surface);
+  box-shadow: var(--dark-shadow-soft);
+}
+
+body.dark-mode .todo-item-wrapper.dragging {
+  background: var(--dark-muted);
+  box-shadow: var(--dark-shadow-hover);
+}

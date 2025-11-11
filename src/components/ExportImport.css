@@ -1,0 +1,74 @@
+.export-import-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  margin: var(--spacing-base) 0;
+}
+
+.export-import-controls .button {
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  padding: var(--spacing-sm) var(--spacing-base);
+  border-radius: var(--radius);
+  border: var(--border) solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: var(--font-sm);
+}
+
+.export-import-controls .button:hover {
+  background: var(--gradient-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+body.dark-mode .export-import-controls .button {
+  background: var(--dark-surface);
+  color: var(--dark-text-secondary);
+  border-color: var(--dark-border);
+  box-shadow: var(--dark-shadow-soft);
+}
+
+body.dark-mode .export-import-controls .button:hover {
+  background: var(--dark-surface);
+  color: var(--dark-text);
+}
+
+.import-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.import-error {
+  font-size: var(--font-sm);
+  line-height: 1.2;
+  color: var(--color-danger);
+  margin-top: var(--spacing-sm);
+  text-align: center;
+}
+
+body.dark-mode .import-error {
+  color: var(--dark-danger);
+}
+
+.export-btn,
+.import-label {
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+body.dark-mode .export-btn,
+body.dark-mode .import-label {
+  color: var(--dark-text);
+}
